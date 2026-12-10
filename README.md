@@ -3,7 +3,8 @@
 * Previous Name: Zeeshan Ali
 * Location: Berlin, Germany. 🇩🇪
 * Nationality: Finnish. 🇫🇮
-* Contact: `zeenix@gmail.com`
+* Contact: https://z-gala.xyz/contact/
+* Website: https://z-gala.xyz
 
 ## Summary
 
